@@ -3,7 +3,7 @@ package main.shop.decorator;
 import main.shop.payment.Payable;
 import main.shop.payment.PaymentResult;
 
-/** Decorator pattern - ConcreteDecorator: tries again when the payment fails. */
+//ConcreteDecorator: tries again when the payment fails
 public class RetryPayment extends PaymentDecorator {
     private final int attempts;
 

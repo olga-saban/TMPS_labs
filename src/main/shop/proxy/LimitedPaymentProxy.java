@@ -3,7 +3,7 @@ package main.shop.proxy;
 import main.shop.payment.Payable;
 import main.shop.payment.PaymentResult;
 
-/** Proxy pattern - protection proxy: same Payable interface, blocks too big amounts. */
+//protection proxy: same Payable interface, blocks too big amounts
 public class LimitedPaymentProxy implements Payable {
     public static final String DENIED = "DENIED";
 
@@ -19,10 +19,10 @@ public class LimitedPaymentProxy implements Payable {
 
     @Override
     public PaymentResult pay(double amount) {
-        if (amount > limit) {                               // access check
+        if (amount > limit) {
             System.out.printf("[Proxy] %.2f blocked (limit %.2f)%n", amount, limit);
-            return new PaymentResult(false, DENIED);        // real object is not called
+            return new PaymentResult(false, DENIED);
         }
-        return real.pay(amount);                            // otherwise delegate unchanged
+        return real.pay(amount);
     }
 }

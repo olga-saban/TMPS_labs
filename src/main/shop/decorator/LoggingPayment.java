@@ -3,7 +3,7 @@ package main.shop.decorator;
 import main.shop.payment.Payable;
 import main.shop.payment.PaymentResult;
 
-/** Decorator pattern - ConcreteDecorator: prints what is paid and the result. */
+//ConcreteDecorator: prints what is paid and the result
 public class LoggingPayment extends PaymentDecorator {
     public LoggingPayment(Payable wrapped) { super(wrapped); }
 
